@@ -1,0 +1,57 @@
+import java.util.Scanner;
+
+public class TugasFunction {
+
+    // Method luas persegi panjang
+    static double luas(double panjang, double lebar) {
+        return panjang * lebar;
+    }
+
+    // Method keliling persegi panjang
+    static double keliling(double panjang, double lebar) {
+        return 2 * (panjang + lebar);
+    }
+
+    // Method konversi Celsius ke Fahrenheit
+    static double fahrenheit(double celsius) {
+        return (celsius * 9 / 5) + 32;
+    }
+
+    // Method konversi Celsius ke Kelvin
+    static double kelvin(double celsius) {
+        return celsius + 273.15;
+    }
+
+    // Method konversi Celsius ke Reamur
+    static double reamur(double celsius) {
+        return celsius * 4 / 5;
+    }
+
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        // Menghitung luas dan keliling
+        System.out.println("=== PERSEGI PANJANG ===");
+
+        System.out.print("Masukkan panjang: ");
+        double panjang = input.nextDouble();
+
+        System.out.print("Masukkan lebar: ");
+        double lebar = input.nextDouble();
+
+        System.out.println("Luas: " + luas(panjang, lebar));
+        System.out.println("Keliling: " + keliling(panjang, lebar));
+
+        // Konversi suhu
+        System.out.println("\n=== KONVERSI SUHU ===");
+
+        System.out.print("Masukkan suhu Celsius: ");
+        double celsius = input.nextDouble();
+
+        System.out.println("Fahrenheit: " + fahrenheit(celsius));
+        System.out.println("Kelvin: " + kelvin(celsius));
+        System.out.println("Reamur: " + reamur(celsius));
+
+        input.close();
+    }
+}
